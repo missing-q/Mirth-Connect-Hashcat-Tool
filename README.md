@@ -1,0 +1,1 @@
+Small python script for formatting Mirth Connect dumped passwords into hashcat format. Currently only supports default digest parameters (hash algorithm PBKDF2WithHmacSHA256, salt size = 8, 60000 iterations).
